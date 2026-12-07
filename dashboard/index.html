@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaunchScope — Token Launch Radar</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark" aria-hidden="true"></div>
+    <div>
+      <h1>LaunchScope</h1>
+      <p class="tag">Token launch radar &mdash; pre-token protocols ranked by implied value</p>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section class="modelbar" id="modelbar"></section>
+
+<section class="controls">
+  <input id="q" type="search" placeholder="Filter by name or slug&hellip;" aria-label="Filter by name or slug">
+  <select id="cat" aria-label="Filter by category"></select>
+  <label class="chk"><input type="checkbox" id="watchonly"> Watchlist only</label>
+  <div class="tabs" role="tablist">
+    <button id="tab-board" class="tab on" type="button">Pre-token board</button>
+    <button id="tab-live" class="tab" type="button">Live tokens</button>
+  </div>
+</section>
+
+<main class="layout">
+  <section class="boardwrap">
+    <table id="board">
+      <thead id="thead"></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    <p class="count" id="count"></p>
+  </section>
+  <aside id="detail" aria-live="polite"></aside>
+</main>
+
+<footer id="foot"></footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
